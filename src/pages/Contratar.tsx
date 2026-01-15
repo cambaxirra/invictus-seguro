@@ -163,7 +163,7 @@ const Contratar = () => {
                       />
                     </div>
                     <div>
-                      <label className="text-sm font-medium mb-2 block">CPF</label>
+                      <label className="text-sm font-medium mb-2 block">CPF/CNPJ</label>
                       <Input
                         name="cpf"
                         value={formData.cpf}
@@ -336,7 +336,7 @@ const Contratar = () => {
                     </div>
 
                     <div>
-                      <label className="text-sm font-medium mb-2 block">Data desejada para coleta</label>
+                      <label className="text-sm font-medium mb-2 block">Data desejada do transporte</label>
                       <Input
                         name="pickupDate"
                         type="date"
@@ -370,7 +370,7 @@ const Contratar = () => {
                       placeholder="Descreva informações adicionais sobre a carga ou entrega..."
                       value={formData.observations}
                       onChange={handleChange}
-                      rows={5}
+                      rows={15}
                       className="bg-muted/50 border-border/50 resize-none"
                     />
                   </div>

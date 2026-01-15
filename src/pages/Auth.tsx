@@ -147,7 +147,7 @@ const Auth = () => {
                   <CreditCard className="absolute left-3 top-1/2 -translate-y-1/2 w-5 h-5 text-muted-foreground" />
                   <Input
                     name="cpf"
-                    placeholder="CPF"
+                    placeholder="CPF/CNPJ"
                     value={formData.cpf}
                     onChange={handleChange}
                     required
@@ -260,7 +260,7 @@ const Auth = () => {
           </div>
           <h2 className="font-display text-4xl font-bold mb-4">INVICTUS</h2>
           <p className="text-muted-foreground text-lg max-w-sm">
-            Tecnologia de ponta em rastreamento e transporte de cargas
+            Tecnologia de ponta em rastreamento e monitoramento de cargas
           </p>
         </div>
 

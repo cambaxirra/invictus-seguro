@@ -4,11 +4,11 @@ import { useNavigate } from "react-router-dom";
 import { ArrowRight, MapPin, Shield, Truck } from "lucide-react";
 
 const heroTexts = [
-  "Sua carga, nossa responsabilidade.",
+  "Sua carga monitorada 24h por dia",
   "Rastreamento em tempo real.",
-  "Segurança em cada quilômetro.",
+  "Segurança no transporte de carga.",
   "Tecnologia que move o Brasil.",
-  "Confiança que transporta.",
+  "Confianta total, segurança real.",
 ];
 
 export const HeroSection = () => {
@@ -52,7 +52,7 @@ export const HeroSection = () => {
           <h1 className="font-display text-5xl md:text-7xl font-bold mb-6 animate-fade-in-up">
             <span className="text-gradient-cyan">INVICTUS</span>
             <br />
-            <span className="text-foreground">Transporte de Cargas</span>
+            <span className="text-foreground">Monitoramento de Cargas</span>
           </h1>
 
           {/* Typewriter effect */}
@@ -108,7 +108,7 @@ export const HeroSection = () => {
               <div className="w-12 h-12 rounded-xl bg-primary/20 flex items-center justify-center mb-4 group-hover:bg-primary/30 transition-colors">
                 <Truck className="w-6 h-6 text-primary" />
               </div>
-              <h3 className="font-display font-semibold text-lg mb-2">Frota Moderna</h3>
+              <h3 className="font-display font-semibold text-lg mb-2">Monitoramento Avançado</h3>
               <p className="text-sm text-muted-foreground">
                 Veículos equipados com a mais alta tecnologia
               </p>

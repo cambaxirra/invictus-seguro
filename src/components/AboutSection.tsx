@@ -3,8 +3,8 @@ import { useNavigate } from "react-router-dom";
 import { ArrowRight, Users, Award, TrendingUp, MapPin } from "lucide-react";
 
 const stats = [
-  { value: "10+", label: "Anos de Experiência", icon: Award },
-  { value: "50K+", label: "Entregas Realizadas", icon: TrendingUp },
+  { value: "5", label: "Anos de Experiência", icon: Award },
+  { value: "50K+", label: "Cargas Monitoradas", icon: TrendingUp },
   { value: "500+", label: "Clientes Satisfeitos", icon: Users },
   { value: "3", label: "Estados Atendidos", icon: MapPin },
 ];
@@ -39,7 +39,7 @@ export const AboutSection = () => {
                   </div>
                   <h3 className="font-display text-3xl font-bold text-gradient-cyan mb-4">INVICTUS</h3>
                   <p className="text-muted-foreground mb-6">
-                    Somos mais do que uma transportadora. Somos parceiros do seu negócio.
+                    Somos mais do que monitoramento. Somos parceiros do seu negócio.
                   </p>
                   
                   {/* Location badges */}
@@ -70,7 +70,7 @@ export const AboutSection = () => {
             </h2>
             
             <p className="text-lg text-muted-foreground mb-6 leading-relaxed">
-              Fundada com a missão de revolucionar o transporte de cargas no Brasil, 
+              Fundada com a missão de revolucionar a segurança no transporte de cargas no Brasil, 
               a INVICTUS nasceu da visão de empreendedores que acreditavam que era possível 
               unir tecnologia de ponta com um atendimento humanizado e eficiente.
             </p>
@@ -78,7 +78,7 @@ export const AboutSection = () => {
             <p className="text-muted-foreground mb-8 leading-relaxed">
               Hoje, somos referência nos estados de Minas Gerais, Rio de Janeiro e São Paulo, 
               atendendo empresas de todos os portes com soluções personalizadas de logística. 
-              Nossa frota moderna, combinada com sistemas de rastreamento GPS de última geração, 
+              Nosso monitoramento moderno, combinado com sistemas de rastreamento GPS de última geração, 
               garante que cada entrega seja realizada com máxima segurança e pontualidade.
             </p>
 

@@ -19,9 +19,9 @@ interface QuickQuestion {
 const quickQuestions: QuickQuestion[] = [
   {
     id: "1",
-    category: "Entregas",
-    question: "Qual o prazo de entrega?",
-    answer: "O prazo de entrega varia de acordo com a origem e destino da carga. Para entregas dentro do mesmo estado, o prazo médio é de 1 a 3 dias úteis. Para entregas interestaduais (MG, RJ, SP), o prazo é de 3 a 7 dias úteis. Oferecemos também o serviço de entrega expressa com coleta e entrega no mesmo dia para casos urgentes.",
+    category: "Monitoramento",
+    question: "Por quanto tempo minha carga será monitorada?",
+    answer: "Nossa segurança é baseada em múltiplas camadas: rastreamento GPS 24/7, monitoramento em tempo real por equipe especializada, veículos com câmeras internas e externas, motoristas certificados e verificados, seguros completos, e protocolos de emergência com tempo de resposta inferior a 5 minutos.",
   },
   {
     id: "2",
@@ -44,7 +44,7 @@ const quickQuestions: QuickQuestion[] = [
   {
     id: "5",
     category: "Cargas",
-    question: "Quais tipos de carga vocês transportam?",
+    question: "Quais tipos de carga vocês monitoram?",
     answer: "Transportamos diversos tipos de carga: produtos industriais, eletrônicos, móveis, alimentos não perecíveis, e-commerce, documentos, entre outros. Temos veículos adequados para cada tipo de carga, incluindo baús refrigerados. Não transportamos cargas perigosas, inflamáveis ou ilícitas.",
   },
   {
@@ -74,8 +74,8 @@ const quickQuestions: QuickQuestion[] = [
   {
     id: "10",
     category: "Serviços",
-    question: "Vocês fazem coleta no local?",
-    answer: "Sim! Realizamos coleta diretamente no endereço de origem, seja residência, empresa ou indústria. Basta agendar a coleta com pelo menos 24 horas de antecedência. Para serviços expressos, a coleta pode ser realizada em até 2 horas após a confirmação.",
+    question: "Quais são os serviços disponíveis para empresas autõnomas?",
+    answer: "TMS, botão de segurança para o motorista, rastreador via GPS e assistência 24 horas.",
   },
 ];
 

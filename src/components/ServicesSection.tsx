@@ -5,15 +5,15 @@ import { ArrowRight, Truck, Package, Clock, Warehouse, RefreshCw, FileText } fro
 const services = [
   {
     icon: Truck,
-    title: "Transporte Dedicado",
-    description: "Veículos exclusivos para sua carga, garantindo agilidade e segurança máxima no transporte.",
-    features: ["Veículo exclusivo", "Rota direta", "Prioridade total"],
+    title: "Monitoramento Dedicado",
+    description: "Tecnologia avançada para sua carga, garantindo agilidade e segurança máxima da frota.",
+    features: ["Tecnologia avançada", "Rota direta", "Prioridade total"],
   },
   {
     icon: Package,
-    title: "Carga Fracionada",
-    description: "Solução econômica para volumes menores, compartilhando o transporte com outras cargas.",
-    features: ["Custo reduzido", "Entregas regulares", "Cobertura ampla"],
+    title: "Botão de pânico",
+    description: "Dispositivo oculto que envia um alerta silencioso à central para socorro imediato e proteção do motorista em situações de risco",
+    features: ["Alerta imediato", "Protocolo de produção", " Segurança do Motorista"],
   },
   {
     icon: Clock,
@@ -58,7 +58,7 @@ export const ServicesSection = () => {
           </h2>
           
           <p className="text-lg text-muted-foreground leading-relaxed">
-            Oferecemos uma gama completa de serviços logísticos, desde transporte 
+            Oferecemos uma gama completa de serviços logísticos, desde monitoramento 
             dedicado até consultoria especializada. Cada solução é pensada para 
             atender às necessidades específicas do seu negócio.
           </p>

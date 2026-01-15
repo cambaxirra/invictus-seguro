@@ -22,7 +22,7 @@ export const Footer = () => {
               <span className="font-display font-bold text-xl">INVICTUS</span>
             </Link>
             <p className="text-muted-foreground text-sm mb-4">
-              Líder em transporte de cargas com tecnologia GPS de ponta. 
+              Líder em  monitoramento de transporte de cargas com tecnologia GPS de ponta. 
               Sua carga, nossa responsabilidade.
             </p>
             <div className="flex gap-3">
@@ -106,7 +106,7 @@ export const Footer = () => {
 
         <div className="border-t border-border pt-8 flex flex-col md:flex-row items-center justify-between gap-4">
           <p className="text-sm text-muted-foreground">
-            © 2024 INVICTUS Transportes. Todos os direitos reservados.
+            © 2024 INVICTUS Seguros. Todos os direitos reservados.
           </p>
           <div className="flex gap-6">
             <Link to="/privacidade" className="text-sm text-muted-foreground hover:text-foreground transition-colors">
